@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Near Vision Test</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div id="app">
+
+    <h1>Near Vision Test (Arm’s Length)</h1>
+
+    <!-- Instructions screen -->
+    <div id="instructions">
+      <p>
+        Hold your device at <strong>full arm’s length</strong>.<br>
+        Keep this distance during the test.
+      </p>
+      <button id="startBtn">Start Test</button>
+    </div>
+
+    <!-- Test screen -->
+    <div id="test" class="hidden">
+      <div id="letter">E</div>
+      <div class="controls">
+        <button data-dir="up">↑</button>
+        <button data-dir="down">↓</button>
+        <button data-dir="left">←</button>
+        <button data-dir="right">→</button>
+      </div>
+    </div>
+
+    <!-- Result screen -->
+    <div id="result" class="hidden"></div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
